@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">BookHub</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="favourites">Favourites</string>
+    <string name="profile">Profile</string>
+    <string name="about_app">About App</string>
+    <string name="navigation_drawer">BookHub</string>
+
+    These both line open drawer and close drawer have no functionality.
+    They only have one use i.e. in ActionBarDrawerToggle's parameter in MainActivity.
+    We can give these string any name and any value,
+    it doesn't affect the functionality of ActionBarDrawerToggle(hamburger icon).
+    <string name="open_drawer">Open Drawer</string>
+    <string name="close_drawer">Close Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="dashboard_fragment">Dashboard Fragment</string>
+    <string name="favourites_fragment">Favourites Fragment</string>
+    <string name="profile_fragment">Profile Fragment</string>
+    <string name="about_app_fragment">About App Fragment</string>
+
+    <string name="BackStackIssue"> </string>
+    <string name="action_sort">Sort</string>
+
+
+    <string name="about_app_description"><b><sup>About This App</sup></b>\nThis app was created as a personal project to enhance my understanding of Android app development. It serves as a practical application of the skills I’ve acquired through tutorials and resources.\n\n<b><sup>Purpose</sup></b>\nThe main goal of this app is to explore and implement key concepts in Android development, allowing me to gain hands-on experience.\n\n<b><sup>Development Journey</sup></b>\nThroughout the development process, I’ve learned about user interface design, functionality integration, and coding best practices. This project has been instrumental in solidifying my knowledge and skills.\n\n<b><sup>Future Improvements</sup></b>\nI plan to continue improving it and experimenting with new ideas as I progress in my learning journey.\n\n<i>Thank you for checking out my project!</i>\n</string>
+    <string name="connect_with_me"><i><b><u><sup>Connect with me</sup></u></b></i></string>
+    <string name="linkedin">"https://www.linkedin.com/in/himanshu-r-shrivastava"</string>
+    <string name="github">https://github.com/Himanshu-R-Shrivastava</string>
+    <string name="gmail">shriva.himanshu@gmail.com</string>
+
+
+</resources>

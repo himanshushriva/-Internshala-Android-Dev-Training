@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardViewDashboard"
+    android:layout_width="match_parent"
+    android:layout_height="130dp"
+    android:layout_margin="5dp"
+    android:backgroundTint="@color/material_dynamic_primary95"
+    android:backgroundTintMode="src_in"
+    app:cardCornerRadius="5dp">
+    <!--android:background="#ffffff"-->
+    <!--android:theme="@style/ThemeOverlay.AppCompat.Dark"
+        android:background="@color/cardview_dark_background"-->
+
+    <LinearLayout
+        android:id="@+id/llContent"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:orientation="horizontal"
+        android:weightSum="6">
+        <!--android:background="@color/white"-->
+        <!--android:layout_height="120dp"-->
+
+        <ImageView
+            android:id="@+id/imgBookImage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1.5"
+            android:padding="5dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher" />
+        <!--android:layout_height="120dp"-->
+
+        <RelativeLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="4.2">
+
+            <TextView
+                android:id="@+id/txtBookName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="Book Name"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtBookAuthor"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/txtBookName"
+                android:padding="8dp"
+                android:text="Name of the Author"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:textStyle="italic" />
+
+            <TextView
+                android:id="@+id/txtBookPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/txtBookAuthor"
+                android:padding="8dp"
+                android:text="Rs. 299"
+                android:textColor="@color/main_color"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/txtBookRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="7dp"
+            android:gravity="center"
+            android:text="4.5"
+            android:textColor="#999900"
+            android:textSize="17sp"
+            app:drawableStartCompat="@drawable/star_rating" />
+        <!--android:layout_alignParentEnd="true"
+        android:drawableStart="@drawable/star_rating"-->
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

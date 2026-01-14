@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".fragment.DashboardFragment">
+    <!--android:fitsSystemWindows="true"
+        for place something(like button etc) above the 3-button navigation bar -->
+
+    <TextView
+        android:id="@+id/txtDashboard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:text="@string/dashboard_fragment"
+        android:textSize="20sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtDashboard"
+        android:padding="10dp" />
+    <!--android:layout_margin="5dp"-->
+
+    <Button
+        android:id="@+id/btnCheckInternet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        android:layout_alignParentBottom="true"
+        android:backgroundTint="@color/material_dynamic_primary30"
+        android:layout_marginHorizontal="5dp"
+        android:textColor="@color/white"
+        android:text="Check Internet"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>

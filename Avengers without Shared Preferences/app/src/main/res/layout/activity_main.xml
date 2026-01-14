@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Login"
+        android:layout_gravity="right"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_width="200dp"
+        android:gravity="center"
+        android:layout_height="wrap_content"
+        android:hint="fefefe"
+        android:text="dddd"
+        android:layout_gravity="center"/>
+
+
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/black_panther"
+        android:layout_gravity="center"/>
+    <!--ImageView gravity is always set to center so we can't change it.
+    we can only change the layout_gravity. -->
+
+</LinearLayout>

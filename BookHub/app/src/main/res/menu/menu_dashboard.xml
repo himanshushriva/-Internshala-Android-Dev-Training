@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_action_sort"
+        android:title="@string/action_sort"
+        android:orderInCategory="100"
+        app:showAsAction="always" />
+        <!--This "orderInCategory" attribute will set the menu icon on the toolbar from left to right according to its value.
+        the value "100" here will set the icon on the last place of toolbar (means at the first place from the right side of the toolbar).-->
+        <!--"showAsAction" will set the menu with the icon on the toolbar.-->
+
+</menu>
